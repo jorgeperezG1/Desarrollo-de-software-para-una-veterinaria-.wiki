@@ -17,10 +17,8 @@ a los veterinarios brindar un mejor servicio a los dueños de las mascotas.
 * Implementar un calendario de vacunación para cada mascota.
 * Diseñar un sistema de seguimiento de peso y estado de salud de las mascotas.
 * Crear un sistema de alertas y notificaciones para recordar citas y vacunas.
-* Desarrollar un sistema de informes y estadísticas para ayudar a los veterinarios a tomar
-* decisiones informadas.
-* Implementar medidas de seguridad para proteger la información de los clientes y
-* mascotas.
+* Desarrollar un sistema de informes y estadísticas para ayudar a los veterinarios a tomar decisiones informadas.
+* Implementar medidas de seguridad para proteger la información de los clientes y mascotas.
 ***
 
 # **Usuarios**
