@@ -1,8 +1,6 @@
 # **Requisitos generales**
-1. Seguridad: El sistema debe proteger la información de los clientes y mascotas mediante medidas
-1. de seguridad adecuadas.
-1. Accesibilidad: El sistema debe ser fácil de usar para los veterinarios, asistentes y
-1. administradores.
+1. Seguridad: El sistema debe proteger la información de los clientes y mascotas mediante medidas de seguridad adecuadas.
+1. Accesibilidad: El sistema debe ser fácil de usar para los veterinarios, asistentes y administradores.
 1. Disponibilidad: El sistema debe estar disponible en todo momento para los usuarios autorizados.
 1. Escalabilidad: El sistema debe poder crecer y adaptarse a las necesidades de la clínica veterinaria.
 1. Mantenimiento: El sistema debe ser fácil de mantener y actualizar.
