@@ -1,11 +1,11 @@
-**## Planteamiento del problema:**
+# **Planteamiento del problema:**
 Diseñar un sistema de gestión de pacientes veterinarios que permita registrar y gestionar
 información de clientes y sus respectivas mascotas, incluyendo datos personales, historial
 médico, calendario de vacunación y peso, con el objetivo de mejorar la organización y eficiencia
 en la atención veterinaria, y brindar un mejor servicio a los dueños de las mascotas.
 ***
 
-**## Objetivo General:**
+# **Objetivo General:**
 Desarrollar un sistema de gestión de pacientes veterinarios eficiente y fácil de usar que permita
 a los veterinarios brindar un mejor servicio a los dueños de las mascotas.
 ***
@@ -23,6 +23,6 @@ a los veterinarios brindar un mejor servicio a los dueños de las mascotas.
 * mascotas.
 ***
 
-**## Usuarios:**
+# **Usuarios:**
 * Veterinarios
 * Clientes
